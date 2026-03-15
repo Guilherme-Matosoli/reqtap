@@ -13,8 +13,8 @@ func main() {
 	enableMITM := flag.Bool("mitm", false, "Enable HTTPS interception (Man-in-the-Middle)")
 
 	flag.Parse()
-
 	cfg := config.NewConfig()
+
 	cfg.EnableHTTPS = *enableHTTPS
 	cfg.EnableMITM = *enableMITM
 
